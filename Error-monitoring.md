@@ -1,6 +1,6 @@
 # Error monitoring
 
-We use http://bugsnag.com/ as our error monitoring tool. Open Food Network is setup to report to it.
+We use http://bugsnag.com/ as our error monitoring tool as Open Food Network is already setup to use it.
 
 ## Account
 
